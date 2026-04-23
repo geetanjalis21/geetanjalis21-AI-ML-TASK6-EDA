@@ -3,7 +3,7 @@
 ##  Objective
 To build a machine learning model using Logistic Regression to classify Iris flower species based on their features.
 
-## 🛠 Tools & Libraries
+## Tools & Libraries
 - Python
 - Pandas
 - NumPy
